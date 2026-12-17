@@ -1,0 +1,2 @@
+# STIWK3014_Course_Registration_System_305506
+Individual assignment purpose.
